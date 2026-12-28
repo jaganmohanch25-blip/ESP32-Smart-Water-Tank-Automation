@@ -1,0 +1,6 @@
+Secrets.h
+*.pem
+*.key
+*.bin
+.pio/
+build/

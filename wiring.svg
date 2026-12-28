@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="550" viewBox="0 0 960 550">
+<rect width="960" height="550" fill="#f4f9fa"/>
+<g font-family="DejaVu Sans,sans-serif" font-size="17" fill="#113945">
+<text x="40" y="48" font-size="28" font-weight="bold">ESP32  /  Tank controller</text>
+<text x="40" y="80">Dry contacts to ground · internal pull-ups · logic wiring only</text>
+<rect x="364" y="125" width="220" height="310" rx="15" fill="#123c48"/>
+<text x="474" y="158" text-anchor="middle" fill="white">ESP32 DevKit</text>
+<path d="M58 200V455H890V300" stroke="#829da6" stroke-width="3" fill="none"/>
+<text x="470" y="487" text-anchor="middle">Common GND</text>
+<path d="M474 435V455" stroke="#829da6" stroke-width="3"/>
+<text x="474" y="425" text-anchor="middle" fill="white">GND</text>
+<g transform="translate(0 200)"><text x="100" y="-30">Top · closes at full</text><text x="630" y="-30">Relay IN · active LOW</text>
+ <text x="385" y="6" fill="white">IO 27</text><text x="506" y="6" fill="white">IO 22</text>
+ <g stroke="#087e79" stroke-width="3" fill="none"><path d="M58 0H155L213 -20M215 0H364M584 0H660"/>
+ <circle cx="155" r="5"/><circle cx="215" r="5"/>
+<circle cx="665" r="5"/></g><text x="680" y="6">3.3 V compatible</text>
+</g>
+<g transform="translate(0 300)"><text x="100" y="-30">Bottom · closes wet</text><text x="630" y="-30">Bottom LED</text>
+ <text x="385" y="6" fill="white">IO 25</text><text x="506" y="6" fill="white">IO 26</text>
+ <g stroke="#087e79" stroke-width="3" fill="none"><path d="M58 0H155L213 -20M215 0H364M584 0H660"/>
+ <circle cx="155" r="5"/><circle cx="215" r="5"/>
+<rect x="660" y="-12" width="78" height="24"/><path d="M738 0H782L806 0M782 -14V14L805 0Z M807 -15V15 M807 0H890"/></g><text x="667" y="6">1 kΩ</text><text x="780" y="36">A → K</text>
+</g>
+<g transform="translate(0 400)"><text x="100" y="-30">Manual · closes ON</text><text x="630" y="-30">Full LED</text>
+ <text x="385" y="6" fill="white">IO 13</text><text x="506" y="6" fill="white">IO 33</text>
+ <g stroke="#087e79" stroke-width="3" fill="none"><path d="M58 0H155L213 -20M215 0H364M584 0H660"/>
+ <circle cx="155" r="5"/><circle cx="215" r="5"/>
+<rect x="660" y="-12" width="78" height="24"/><path d="M738 0H782L806 0M782 -14V14L805 0Z M807 -15V15 M807 0H890"/></g><text x="667" y="6">1 kΩ</text><text x="780" y="36">A → K</text>
+</g>
+<text x="40" y="527">Relay supply and load omitted. Keep the pump disconnected during testing.</text></g></svg>
